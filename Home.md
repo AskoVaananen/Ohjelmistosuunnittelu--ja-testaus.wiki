@@ -2,7 +2,7 @@
 
 * [Etusivu](Etusivu-info)  
 
- * [Vaatimusmäärittely-sivu]()
+ * [Vaatimusmäärittely-sivu](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely-sivu)
    * [Yleinen use case 1-sivu]()
     * [Yleinen use case 2-sivu]()
     * [Ominaisuus 1-sivu]()
