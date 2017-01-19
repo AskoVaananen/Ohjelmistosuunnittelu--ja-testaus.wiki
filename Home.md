@@ -1,6 +1,6 @@
 # Runko
 
-* [Etusivu](Etusivu-info)  
+* [Etusivu](Etusivu)  
 
  * [Vaatimusmäärittely-sivu](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely-sivu)
    * [Yleinen use case 1-sivu]()
