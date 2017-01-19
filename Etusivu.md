@@ -7,7 +7,7 @@
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](https://openclipart.org/image/300px/svg_to_png/38449/58294main-The.Brain.in.Space-page-111-experiment-3d-2.png&disposition=attachment)
+![](https://i.ytimg.com/vi/kdRulddkql8/maxresdefault.jpg)
 
 
 ### Tiedot
