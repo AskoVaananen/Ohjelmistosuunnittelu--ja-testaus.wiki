@@ -14,7 +14,7 @@
 
 * H8688
 * Versionumero X.Y.Z
-* [Linkki vaatimusmäärittelyyn](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
+* [Linkki vaatimusmäärittelyyn](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely-sivu)
 
 
 
