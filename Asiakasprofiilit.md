@@ -9,25 +9,23 @@ Näitä hahmo esimerkkejä voidaan käyttää palvelumäärittelyssä/suunnittel
 
 # Persoona 1
 
-![](https://openclipart.org/image/300px/svg_to_png/219445/Young.png&disposition=attachment)
+![](https://www.google.fi/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwia56KWh-DRAhWL3SwKHTzYD-wQjRwIBw&url=http%3A%2F%2Fwww.clipartkid.com%2Ffootball-player-silhouette-cliparts%2F&bvm=bv.145393125,d.bGg&psig=AFQjCNFL11arq6hkW4xWrIsCNcjj-3e8OA&ust=1485528529188759)
 
-  * Jarno Purnu
-  * Jarno on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Jarno harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Jarmolla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
+  * Matti Vahtokari
+  * Matti on 22 vuotias tietotekniikan opiskelija Jyväskylän ammatikorkeakoulussa. 
+  * Hän toimii pätkätöissä baarimikkona ja harrastaa jalkapalloa. Matti asuu keskustassa yksiössä kissansa kanssa. Matilla jää yleensä kaikki hommat viimetippaan ja eikä hänellä tulisi mikään homma valmiiksi ilman viimeistä palautuspäivää.
 
-  * Arvo: Uskalikot, vaikuttajat
+
+  * Arvo: Perässähiihtäjä, nukkujat
 
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Tuleva asiakas
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+Matti on taitava tietokoneen peruskäyttäjä.
 
 
 
