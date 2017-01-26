@@ -28,21 +28,21 @@ Matti on taitava tietokoneen peruskäyttäjä.
 
 ## Persoona
 
-  * Olga Tammimäki
-  * Olga on 36-vuotias toimintaterapia opiskelija. Hän on alanvaihtaja, sillä hän on aikaisemmalta ammatiltaan artesaani, 
-mutta alan töitä on ollut todella vaikea saada. Toisaalta vuodet ovat vierähtäneet lasten kanssa kotona, mutta nyt kun nuorinkin on koulussa, on aika miettiä omaa ammatillista tulevaisuutta. Olga asuu Petäjävedellä omakotitalossa. Hän harrastaa omavarasitaloutta ja pitää eettisyyttä merkittävänä tekijänä. Tammimäen suvulla on maatila, joka on ollut tyhjillään viimeiset 10 vuotta. Tilalle olisi hyvä löytää uutta käyttöä.
+  * Tiina Jylhä
+  * 25- vuotias opsikelija, asuu nykyisin Jyväskylässä Kuokkalassa.  Opiskelee mediatekniikkaan Jyväskylän Ammattikorkeakoulussa kolmatta vuotta.
+  * Tiina on kotoisin lapista ja on tottunut raskaaseen työhön jo pienestä pitäen.  Tiinalla tulee usein hommat valmiiksi etuajassa hänen luonteensa takia. Tiina on kova ottamaan stressiä helposti ja on parhaimmillaan silloin kun saa suunnitella itse kaiken alusta asti. Tiina on todella tarkka noudattamaan ohjeita.
 
-  * Arvo: Avoin etsijä
+  * Arvo: Pilkunviilaaja
 
 ### Ryhmä/segmentti:
 
-Mahdollinen PetCapsule-yrittäjä
+Asiakas
 
 
 
 ### Välineet ja vehkeet:
 
-Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpeen mukaan. 
+Taitava ohjelmoija jolla on myös visuaalista silmää. 
 
 
 
