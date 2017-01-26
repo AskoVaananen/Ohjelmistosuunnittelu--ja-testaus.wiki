@@ -1,6 +1,6 @@
 
 
-# Persoona 1
+# Matti Vahtokari
 
 ![](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyE4XyN-JDIIW_rmcPkjwS90xakb0GPtn7ZCpMr7OBrcjBOqLm)
 
@@ -22,9 +22,9 @@ Matti on taitava tietokoneen peruskäyttäjä.
 
 
 
-# Persoona 2
+# Tiina Jylhä
 
-![](https://openclipart.org/image/300px/svg_to_png/315/TheresaKnott-worldlabel-ladyface.png&disposition=attachment)
+![](https://img.clipartfest.com/99670ffb47b284f9238885fe4303eb21_woman-silhouette-clipart-female-silhouette_256-647.png)
 
 ## Persoona
 
