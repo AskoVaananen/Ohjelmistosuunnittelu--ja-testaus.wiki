@@ -2,7 +2,7 @@
 
 # Persoona 1
 
-![](https://openclipart.org/download/217712/Football-think.svg)
+![](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyE4XyN-JDIIW_rmcPkjwS90xakb0GPtn7ZCpMr7OBrcjBOqLm)
 
   * Matti Vahtokari
   * Matti on 22 vuotias tietotekniikan opiskelija Jyväskylän ammatikorkeakoulussa. 
