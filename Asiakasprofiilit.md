@@ -1,15 +1,8 @@
-## Persoona esimerkit:
-
-Osan profiilihahmoista määritteli [Juha Hautanen](https://www.linkedin.com/in/juhahautanen)
-Kiitoksia! 
-
-Näitä hahmo esimerkkejä voidaan käyttää palvelumäärittelyssä/suunnittelun tukena.
-
 
 
 # Persoona 1
 
-![](https://www.google.fi/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwia56KWh-DRAhWL3SwKHTzYD-wQjRwIBw&url=http%3A%2F%2Fwww.clipartkid.com%2Ffootball-player-silhouette-cliparts%2F&bvm=bv.145393125,d.bGg&psig=AFQjCNFL11arq6hkW4xWrIsCNcjj-3e8OA&ust=1485528529188759)
+![](https://openclipart.org/download/217712/Football-think.svg)
 
   * Matti Vahtokari
   * Matti on 22 vuotias tietotekniikan opiskelija Jyväskylän ammatikorkeakoulussa. 
