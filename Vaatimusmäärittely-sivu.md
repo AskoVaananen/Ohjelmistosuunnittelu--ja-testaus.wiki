@@ -6,7 +6,7 @@
 * [Asiakastarina]()
 * [Sidosryhmät ja profiilikuvaukset](Asiakasprofiilit)
 * [Sidosryhmäkuva](Sidosryhmäkuva)
-* [Asiakaspolku]()
+* [Asiakaspolku](Asiakaspolku)
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
