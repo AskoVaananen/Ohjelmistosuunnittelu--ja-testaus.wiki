@@ -59,11 +59,11 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| VY001 | Arviointityökalun käyttö tulee olla helppoa | Mikä osa-alue | Kuka vastaa | 
+| VY002 | Arviointityökalun käyttö tulee ohjeistaa bannereilla | Mikä osa-alue | Kuka vastaa | 
+| VY003 | Arviointityökalu tulee olla käytettäväksi englanniksi sekä suomeksi | Mikä osa-alue | Kuka vastaa |
+| VY004 | Arviointityökaluun tulevan dokumentin tulee olla JAMK:in raportointipohjan mukainen dokumentti | Mikä osa-alue | Kuka vastaa | 
+
 
 
 
@@ -80,11 +80,14 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| VT001 | Arvioijan tulee ymmärtää arvosteluasteikon erot selvästi | Mikä osa-alue | Kuka vastaa | 
+| VT002 | Arviointityökalun käyttö tulee olla ohjeistettu selvästi | Mikä osa-alue | Kuka vastaa | 
+| VT003 | Onglematilanteissa palvelulla täytyy olla joku hallitsija kuka ohjeistaa käytössä. | Mikä osa-alue | Kuka vastaa | 
+| VT004 | Arviointityökalussa olevat vaihtoehdot/arviointikohta täytyy olla selvästi esitetty | Mikä osa-alue | Kuka vastaa | 
+| VT005 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | Mikä osa-alue | Kuka vastaa | 
+| VT005 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | Mikä osa-alue | Kuka vastaa | 
+| VT005 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | Mikä osa-alue | Kuka vastaa | 
+| VT005 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | Mikä osa-alue | Kuka vastaa | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
