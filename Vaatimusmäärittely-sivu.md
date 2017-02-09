@@ -53,17 +53,6 @@
 ![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| VY001 | Arviointityökalun käyttö tulee olla helppoa | Mikä osa-alue | Kuka vastaa | 
-| VY002 | Arviointityökalun käyttö tulee ohjeistaa bannereilla | Mikä osa-alue | Kuka vastaa | 
-| VY003 | Arviointityökalu tulee olla käytettäväksi englanniksi sekä suomeksi | Mikä osa-alue | Kuka vastaa |
-| VY004 | Arviointityökaluun tulevan dokumentin tulee olla JAMK:in raportointipohjan mukainen dokumentti | Mikä osa-alue | Kuka vastaa | 
-
 
 
 
@@ -84,13 +73,24 @@
 | VT002 | Arviointityökalun käyttö tulee olla ohjeistettu selvästi | Mikä osa-alue | Kuka vastaa | 
 | VT003 | Onglematilanteissa palvelulla täytyy olla joku hallitsija kuka ohjeistaa käytössä. | Mikä osa-alue | Kuka vastaa | 
 | VT004 | Arviointityökalussa olevat vaihtoehdot/arviointikohta täytyy olla selvästi esitetty | Mikä osa-alue | Kuka vastaa | 
-| VT005 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | Mikä osa-alue | Kuka vastaa | 
-| VT005 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | Mikä osa-alue | Kuka vastaa | 
-| VT005 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | Mikä osa-alue | Kuka vastaa | 
-| VT005 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | Mikä osa-alue | Kuka vastaa | 
+| VT005 | Asiakas voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | Mikä osa-alue | Kuka vastaa | 
+| VT006 |  | Mikä osa-alue | Kuka vastaa | 
+| VT007 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | Mikä osa-alue | Kuka vastaa | 
+| VT008 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | Mikä osa-alue | Kuka vastaa | 
+| VT009 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | Mikä osa-alue | Kuka vastaa | 
+| VT010 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | Mikä osa-alue | Kuka vastaa | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
+### Muut (other)
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
+| VET001 | Arviointityökalun käyttö tulee olla helppoa | Suorituskyky | Kuka vastaa | 
+| VET002 | Arviointityökalun käyttö tulee ohjeistaa bannereilla | Suorituskyky | Kuka vastaa | 
+| VET003 | Arviointityökalu tulee olla käytettäväksi englanniksi sekä suomeksi | Suorituskyky | Kuka vastaa | 
+| VET004 | Arviointityökaluun tulevan dokumentin tulee olla JAMK:in raportointipohjan mukainen dokumentti | Suorituskyky | Kuka vastaa | 
+| VET005 | Sivuston tulee olla silmälle miellyttävä  | Suorituskyky | Kuka vastaa | 
+    
 
 
 
@@ -99,19 +99,9 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-
-### Luotettavuus?
-
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| VS001 | Arviointityökalun käyttö tulee olla varmistettu suurella käyttäjämäärällä | Suorituskyky | Kuka vastaa | 
+| VS002 | Arviointityökalun sivun tulee lataantua vähintään 4:ssä sekunissa. | Suorituskyky | Kuka vastaa | 
+ 
 
 
 ### Tietoturva?
@@ -119,24 +109,10 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-
-### Käytettävyys
+| VS001 | Opinnäytetyön arviointityökalun web-portaali tulee olla suojattu SSL- yhteydellä | Tietoturva | Kuka vastaa | 
+| VS002 | Kirjautuminen palveluun tulee olla luotettavasta lähteestä, esim JAMK:in omilla tunnuksilla  | Tietoturva | Kuka vastaa | 
 
 
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
 
 ## Palvelu MockUp-prototyyppi
