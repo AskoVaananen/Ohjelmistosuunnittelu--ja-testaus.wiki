@@ -83,11 +83,11 @@ Palvelu toimii web-selaimessa, palvelu on tehty opinnäytetyön arviointia varte
 ### Muut (other)
 | Id | Vaatimuksen kuvaus | kategoria |  
 |:-:|:-:|:-:|:-:|
-| VET001 | Arviointityökalun käyttö tulee olla helppoa | Suorituskyky |  
-| VET002 | Arviointityökalun käyttö tulee ohjeistaa bannereilla | Suorituskyky | 
-| VET003 | Arviointityökalu tulee olla käytettäväksi englanniksi sekä suomeksi | Suorituskyky | 
-| VET004 | Arviointityökaluun tulevan dokumentin tulee olla JAMK:in raportointipohjan mukainen dokumentti | Suorituskyky |
-| VET005 | Sivuston tulee olla silmälle miellyttävä  | Suorituskyky | 
+| VET001 | Arviointityökalun käyttö tulee olla helppoa | Ei-toiminallinen |  
+| VET002 | Arviointityökalun käyttö tulee ohjeistaa bannereilla | Ei-toiminallinen | 
+| VET003 | Arviointityökalu tulee olla käytettäväksi englanniksi sekä suomeksi | Ei-toiminallinen | 
+| VET004 | Arviointityökaluun tulevan dokumentin tulee olla JAMK:in raportointipohjan mukainen dokumentti | Ei-toiminallinen |
+| VET005 | Sivuston tulee olla silmälle miellyttävä  | Ei-toiminallinen | 
     
 
 
@@ -131,43 +131,6 @@ Palvelu toimii web-selaimessa, palvelu on tehty opinnäytetyön arviointia varte
 | [Ominaisuus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
-
-
-## Julkaisun suunnitelma
-
-| Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
-|:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
-
-# Palvelun/ohjelmiston arkkitehtuuri 
-
-### Yleinen sijoittelunäkymä (Deployment diagram )
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
-
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
-### Ylläpito (Maintenance)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
-### Yleinen tietokantakuvaus (Database ER-diagram)
-
-ER-kaavio
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 
 # Testauksen vaatimukset (Testing requirements)
