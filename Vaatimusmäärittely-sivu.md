@@ -3,8 +3,8 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina](Asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset](Asiakasprofiilit)
+* [Asiakastarina](#asiakastarina)
+* [Sidosryhmät ja profiilikuvaukset](#asiakasprofiilit)
 * [Sidosryhmäkuva](Sidosryhmäkuva)
 * [Asiakaspolku](Asiakaspolku)
 * [Yleinen käyttötapaus]()
