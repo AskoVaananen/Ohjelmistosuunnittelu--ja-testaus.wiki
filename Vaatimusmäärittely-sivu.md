@@ -124,10 +124,10 @@ Palvelu toimii web-selaimessa, palvelu on tehty opinnäytetyön arviointia varte
 
 | Ominaisuus | Prioriteetti | 
 | :-: | :-: | :-: |
-| [Työn lataaminen](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | 1 | 
-| [Työn arvioiminen](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | 1 | 
-| [Työn katselu](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | 2 | 
-| [Yhteenveto](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | 3 | 
+| [Työn lataaminen](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Ominaisuus---Ty%C3%B6n-lataaminen) | 1 | 
+| [Työn arvioiminen](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Ominaisuus---Ty%C3%B6n-lataaminen) | 1 | 
+| [Työn katselu]https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Ominaisuus---Ty%C3%B6n-lataaminen) | 2 | 
+| [Yhteenveto](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Ominaisuus---Ty%C3%B6n-lataaminen) | 3 | 
 
 
 # Testauksen vaatimukset (Testing requirements)
