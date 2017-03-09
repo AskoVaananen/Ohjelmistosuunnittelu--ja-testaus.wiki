@@ -18,19 +18,13 @@
 * [Lähteet]()
 
 ## Johdatus
-
+Tässä vaatimusmäärittelyssä keskitytään opinnäytetyön arviointityökalun vaatimusmäärittelyyn.  Opinnäytetyön arviointityökalu kehitetään, koska opinnäytetyön arviointia varten on olemassa varsin huonot ohjeet ja halutaan koota arviot yhteen paikkaan helposti saataville.
 
 
 
 ### Palvelukuvaus
 
-
-
-### Vaatimusmäärittelytyön tilaaja
-
- 
-
-### Vaatimusmäärittelyn toimittaja
+Palvelu toimii web-selaimessa, palvelu on tehty opinnäytetyön arviointia varten. Opinnäytetyö ladataan palveluun opiskelijan toimesta, jota voi sitten eri arvioijat arvioida suoraan palvelussa, kun se on kerran sinne ladattu. Arvioijilla on mahdollisuus arvioida kaikkien opiskelijoiden töitä palvelussa, joille hän toimii arvioijana. Arviot koostetaan yhteen palvelussa yhteistä katselmointia varten. Palveluun kirjaudutaan opiskelijatunnuksilla. 
 
 
 ## Asiakastarina
