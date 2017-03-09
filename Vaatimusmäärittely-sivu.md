@@ -35,9 +35,12 @@
 
 ## Asiakastarina
 
+[Linkki asiakastarinaan](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakastarina)
+
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
+[Linkki asiakasprofiileihin](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit)
 
 
 ## Sidosryhmäkuva (Stakeholder map)
