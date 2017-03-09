@@ -60,8 +60,6 @@ Palvelu toimii web-selaimessa, palvelu on tehty opinnäytetyön arviointia varte
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
-
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
@@ -69,27 +67,27 @@ Palvelu toimii web-selaimessa, palvelu on tehty opinnäytetyön arviointia varte
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| VT001 | Arvioijan tulee ymmärtää arvosteluasteikon erot selvästi | Mikä osa-alue | Kuka vastaa | 
-| VT002 | Arviointityökalun käyttö tulee olla ohjeistettu selvästi | Mikä osa-alue | Kuka vastaa | 
-| VT003 | Onglematilanteissa palvelulla täytyy olla joku hallitsija kuka ohjeistaa käytössä. | Mikä osa-alue | Kuka vastaa | 
-| VT004 | Arviointityökalussa olevat vaihtoehdot/arviointikohta täytyy olla selvästi esitetty | Mikä osa-alue | Kuka vastaa | 
-| VT005 | Asiakas voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | Mikä osa-alue | Kuka vastaa | 
+| VT001 | Arvioijan tulee ymmärtää arvosteluasteikon erot selvästi |  
+| VT002 | Arviointityökalun käyttö tulee olla ohjeistettu selvästi | 
+| VT003 | Onglematilanteissa palvelulla täytyy olla joku hallitsija kuka ohjeistaa käytössä. | 
+| VT004 | Arviointityökalussa olevat vaihtoehdot/arviointikohta täytyy olla selvästi esitetty |
+| VT005 | Asiakas voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | 
 | VT006 |  | Mikä osa-alue | Kuka vastaa | 
-| VT007 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | Mikä osa-alue | Kuka vastaa | 
-| VT008 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | Mikä osa-alue | Kuka vastaa | 
-| VT009 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | Mikä osa-alue | Kuka vastaa | 
-| VT010 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | Mikä osa-alue | Kuka vastaa | 
+| VT007 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | 
+| VT008 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | 
+| VT009 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona |
+| VT010 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 ### Muut (other)
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus | kategoria |  
 |:-:|:-:|:-:|:-:|
-| VET001 | Arviointityökalun käyttö tulee olla helppoa | Suorituskyky | Kuka vastaa | 
-| VET002 | Arviointityökalun käyttö tulee ohjeistaa bannereilla | Suorituskyky | Kuka vastaa | 
-| VET003 | Arviointityökalu tulee olla käytettäväksi englanniksi sekä suomeksi | Suorituskyky | Kuka vastaa | 
-| VET004 | Arviointityökaluun tulevan dokumentin tulee olla JAMK:in raportointipohjan mukainen dokumentti | Suorituskyky | Kuka vastaa | 
-| VET005 | Sivuston tulee olla silmälle miellyttävä  | Suorituskyky | Kuka vastaa | 
+| VET001 | Arviointityökalun käyttö tulee olla helppoa | Suorituskyky |  
+| VET002 | Arviointityökalun käyttö tulee ohjeistaa bannereilla | Suorituskyky | 
+| VET003 | Arviointityökalu tulee olla käytettäväksi englanniksi sekä suomeksi | Suorituskyky | 
+| VET004 | Arviointityökaluun tulevan dokumentin tulee olla JAMK:in raportointipohjan mukainen dokumentti | Suorituskyky |
+| VET005 | Sivuston tulee olla silmälle miellyttävä  | Suorituskyky | 
     
 
 
@@ -97,21 +95,20 @@ Palvelu toimii web-selaimessa, palvelu on tehty opinnäytetyön arviointia varte
 ### Suorituskyky? (Performance)
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus | kategoria | 
 |:-:|:-:|:-:|:-:|
-| VS001 | Arviointityökalun käyttö tulee olla varmistettu suurella käyttäjämäärällä | Suorituskyky | Kuka vastaa | 
-| VS002 | Arviointityökalun sivun tulee lataantua vähintään 4:ssä sekunissa. | Suorituskyky | Kuka vastaa | 
+| VS001 | Arviointityökalun käyttö tulee olla varmistettu suurella käyttäjämäärällä | Suorituskyky | 
+| VS002 | Arviointityökalun sivun tulee lataantua vähintään 4:ssä sekunissa. | Suorituskyky | 
  
 
 
 ### Tietoturva?
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|:-:|
-| VS001 | Opinnäytetyön arviointityökalun web-portaali tulee olla suojattu SSL- yhteydellä | Tietoturva | Kuka vastaa | 
-| VS002 | Kirjautuminen palveluun tulee olla luotettavasta lähteestä, esim JAMK:in omilla tunnuksilla  | Tietoturva | Kuka vastaa | 
-
+| VS001 | Opinnäytetyön arviointityökalun web-portaali tulee olla suojattu SSL- yhteydellä | Tietoturva | 
+| VS002 | Kirjautuminen palveluun tulee olla luotettavasta lähteestä, esim JAMK:in omilla tunnuksilla  | Tietoturva | 
 
 
 
