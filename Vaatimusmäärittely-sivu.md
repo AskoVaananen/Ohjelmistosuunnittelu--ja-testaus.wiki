@@ -56,11 +56,13 @@
 
 
 
-
-
-
-
 ## Yleiset käyttötapaukset (General Use Cases)
+
+[Käyttötapaus 1. Työn lataaminen](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-1.-Ty%C3%B6n-lataaminen-palveluun)
+[Käyttötapaus 2. Työn lataaminen](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-1.-Ty%C3%B6n-lataaminen-palveluun)
+[Käyttötapaus 3. Työn lataaminen](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-1.-Ty%C3%B6n-lataaminen-palveluun)
+[Käyttötapaus 4. Työn lataaminen](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-1.-Ty%C3%B6n-lataaminen-palveluun)
+
 
 
 
