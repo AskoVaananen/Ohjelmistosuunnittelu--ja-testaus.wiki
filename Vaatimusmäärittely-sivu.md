@@ -65,18 +65,18 @@ Palvelu toimii web-selaimessa, palvelu on tehty opinnäytetyön arviointia varte
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus | kategoria | 
 |:-:|:-:|:-:|:-:|
-| VT001 | Arvioijan tulee ymmärtää arvosteluasteikon erot selvästi |  
-| VT002 | Arviointityökalun käyttö tulee olla ohjeistettu selvästi | 
-| VT003 | Onglematilanteissa palvelulla täytyy olla joku hallitsija kuka ohjeistaa käytössä. | 
-| VT004 | Arviointityökalussa olevat vaihtoehdot/arviointikohta täytyy olla selvästi esitetty |
-| VT005 | Asiakas voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | 
-| VT006 |  | Mikä osa-alue | Kuka vastaa | 
-| VT007 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | 
-| VT008 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | 
-| VT009 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona |
-| VT010 | Käyttäjä voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona | 
+| VT001 | Arvioijan tulee ymmärtää arvosteluasteikon erot selvästi. | Toiminnallinen |
+| VT002 | Arviointityökalun käyttö tulee olla ohjeistettu selvästi. | Toiminnallinen |
+| VT003 | Onglematilanteissa palvelulla täytyy olla joku hallitsija, kuka ohjeistaa käytössä. | Toiminnallinen |
+| VT004 | Arviointityökalussa olevat vaihtoehdot/arviointikohdat täytyy olla selvästi esitetty. | Toiminnallinen |
+| VT005 | Asiakas voi itse ladata arvioitavan työn palveluun .doc tai .pdf päätteisenä tiedostona. | Toiminnallinen |
+| VT006 | Työtä ladattaessa tulee määrittää arvioijat tunnuksen perusteella. | Toiminnallinen |  
+| VT007 | Työtä ei voi arvioida kuin arvioijat, joilla on oikeus työn arviointiin. | Toiminnallinen | 
+| VT008 | Opiskelija ei voi nähdä kuin oman arvionsa. | Toiminnallinen | 
+| VT009 | Ohjaavat opettajat (arvioijat) näkee ainoastaan arviot. | Toiminnallinen |
+| VT010 | Palvelusta tulee olla saatavilla arviot koostetta varten arviointien jälkeen. | Toiminnallinen |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
