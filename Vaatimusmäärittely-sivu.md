@@ -66,7 +66,7 @@ Palvelu toimii web-selaimessa, palvelu on tehty opinnäytetyön arviointia varte
 
 
 | Id | Vaatimuksen kuvaus | kategoria | 
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|
 | VT001 | Arvioijan tulee ymmärtää arvosteluasteikon erot selvästi. | Toiminnallinen |
 | VT002 | Arviointityökalun käyttö tulee olla ohjeistettu selvästi. | Toiminnallinen |
 | VT003 | Onglematilanteissa palvelulla täytyy olla joku hallitsija, kuka ohjeistaa käytössä. | Toiminnallinen |
@@ -82,7 +82,7 @@ Palvelu toimii web-selaimessa, palvelu on tehty opinnäytetyön arviointia varte
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 ### Muut (other)
 | Id | Vaatimuksen kuvaus | kategoria |  
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|
 | VET001 | Arviointityökalun käyttö tulee olla helppoa | Ei-toiminallinen |  
 | VET002 | Arviointityökalun käyttö tulee ohjeistaa bannereilla | Ei-toiminallinen | 
 | VET003 | Arviointityökalu tulee olla käytettäväksi englanniksi sekä suomeksi | Ei-toiminallinen | 
@@ -96,7 +96,7 @@ Palvelu toimii web-selaimessa, palvelu on tehty opinnäytetyön arviointia varte
 
 
 | Id | Vaatimuksen kuvaus | kategoria | 
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|
 | VS001 | Arviointityökalun käyttö tulee olla varmistettu suurella käyttäjämäärällä | Suorituskyky | 
 | VS002 | Arviointityökalun sivun tulee lataantua vähintään 4:ssä sekunissa. | Suorituskyky | 
  
@@ -106,7 +106,7 @@ Palvelu toimii web-selaimessa, palvelu on tehty opinnäytetyön arviointia varte
 
 
 | Id | Vaatimuksen kuvaus | kategoria |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|
 | VS001 | Opinnäytetyön arviointityökalun web-portaali tulee olla suojattu SSL- yhteydellä | Tietoturva | 
 | VS002 | Kirjautuminen palveluun tulee olla luotettavasta lähteestä, esim JAMK:in omilla tunnuksilla  | Tietoturva | 
 
