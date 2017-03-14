@@ -46,7 +46,13 @@ Palvelu toimii web-selaimessa, palvelu on tehty opinnäytetyön arviointia varte
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-[Profiili 1](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#matti-vahtokari)  
+[Profiili 1](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#matti-vahtokari)   
+[Profiili 2](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#tiina-jylh%C3%A4)  
+[Profiili 3](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#magnus-wilsten)  
+[Profiili 4](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#donald-wilcot)  
+[Profiili 5](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#tiina-jylh%C3%A4)  
+[Profiili 6](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#tiina-jylh%C3%A4)
+
 
 
 
