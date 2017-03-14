@@ -14,7 +14,7 @@
 
 ### Ryhmä/segmentti:
 
-Tuleva asiakas
+Opiskelija
 
 ### Välineet ja vehkeet:
 
@@ -36,7 +36,7 @@ Matti on taitava tietokoneen peruskäyttäjä.
 
 ### Ryhmä/segmentti:
 
-Asiakas
+Opiskelija
 
 
 
@@ -65,9 +65,33 @@ Vanhanaikainen joka kunnioittaa perinteitä
 
 ### Ryhmä/segmentti:
 
-Asiakas
+Opiskelija
 
 ### Välineet ja vehkeet:
 
 Käyttää aktiivisesti sosiaalista mediaa
+
+
+
+![](http://us.123rf.com/450wm/corund/corund1507/corund150700050/42103972-man-and-swedish-flag.jpg?ver=6)
+
+## Persoona
+
+  * Donald Wilcot
+
+  * Donald on suuren IT-alan yrityksen ohjelmistoarkkitehti, tämä ohjelmistokuningas on ollut mukana isoissa projekteissa ja on ohjelmistotuotannon edelläkävijä.
+  * Donald on 42-vuotias.
+ 
+
+### Arvot  
+
+Kunnioittaa arvokasta työtä ja tavoittelee täydellisyyttä
+
+### Ryhmä/segmentti:
+
+Opinnäytetyön tilaaja
+
+### Välineet ja vehkeet:
+
+Rakentaa softan vaikka leivänpaahtimella.
 
