@@ -72,8 +72,10 @@ Opiskelija
 Käyttää aktiivisesti sosiaalista mediaa
 
 
+# Donald Wilcot
 
-![](http://us.123rf.com/450wm/corund/corund1507/corund150700050/42103972-man-and-swedish-flag.jpg?ver=6)
+
+![](http://www.churchplanting.com/wp-content/uploads/2012/07/the-boss-1024x10241.jpg)
 
 ## Persoona
 
