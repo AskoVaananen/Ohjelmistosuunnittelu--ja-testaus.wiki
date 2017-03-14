@@ -126,7 +126,7 @@ Palvelu toimii web-selaimessa, palvelu on tehty opinnäytetyön arviointia varte
 | :-: | :-: | 
 | [Työn lataaminen](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Ominaisuus---Ty%C3%B6n-lataaminen) | 1 | 
 | [Työn arvioiminen](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Ominaisuus---Ty%C3%B6n-lataaminen) | 1 | 
-| [Työn katselu]https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Ominaisuus---Ty%C3%B6n-lataaminen) | 2 | 
+| [Työn katselu](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Ominaisuus---Ty%C3%B6n-lataaminen) | 2 | 
 | [Yhteenveto](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Ominaisuus---Ty%C3%B6n-lataaminen) | 3 | 
 
 
