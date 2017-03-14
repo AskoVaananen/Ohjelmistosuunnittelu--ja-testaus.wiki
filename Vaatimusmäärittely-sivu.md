@@ -10,7 +10,7 @@
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
+* [Palvelu MockUp](#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet]()
 * [Julkaisun suunnitelma]()
 * [Palvelun/ohjelmiston arkkitehtuuri]()
