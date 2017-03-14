@@ -1,1 +1,1 @@
-![](http://imgur.com/a/3DHsL)
+![Stakeholder map](http://imgur.com/a/3DHsL)
