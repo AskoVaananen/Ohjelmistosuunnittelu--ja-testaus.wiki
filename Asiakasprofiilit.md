@@ -14,7 +14,8 @@
 
 ### Ryhmä/segmentti:
 
-Opiskelija
+  * Opiskelija
+  * Vertaisarvioija
 
 ### Välineet ja vehkeet:
 
@@ -36,8 +37,8 @@ Matti on taitava tietokoneen peruskäyttäjä.
 
 ### Ryhmä/segmentti:
 
-Opiskelija
-
+  * Opiskelija
+  * Vertaisarvioija
 
 
 ### Välineet ja vehkeet:
@@ -65,7 +66,8 @@ Vanhanaikainen joka kunnioittaa perinteitä
 
 ### Ryhmä/segmentti:
 
-Opiskelija
+  * Opiskelija
+  * Vertaisarvioija
 
 ### Välineet ja vehkeet:
 
@@ -92,7 +94,8 @@ Kunnioittaa arvokasta työtä ja tavoittelee täydellisyyttä
 
 ### Ryhmä/segmentti:
 
-Opinnäytetyön tilaaja
+  * Opinnäytetyön tilaaja
+  * Arvioija
 
 ### Välineet ja vehkeet:
 
