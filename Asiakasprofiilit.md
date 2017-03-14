@@ -98,3 +98,29 @@ Opinnäytetyön tilaaja
 
 Rakentaa softan vaikka leivänpaahtimella.
 
+
+# Mooses Virtanen
+
+
+<img src="http://www.reijotelaranta.fi/data/kuvat/cache/opettaja.jpg-300x159.jpg" width="270">
+
+## Persoona
+
+  * Mooses Virtanen
+
+  * Mooses on 52-vuotias.
+  * Mooses opettaa JAMK:illa tietotekniikkaa ja on koulutusvastaavan tehtävissä.
+ 
+
+### Arvot  
+
+Tykkää kun asiat tehdään ajallaan.
+
+### Ryhmä/segmentti:
+
+  * Arvioija
+  * Opinnäytetyön ohjaaja
+
+### Välineet ja vehkeet:
+
+Harrastaa valokuvausta.
