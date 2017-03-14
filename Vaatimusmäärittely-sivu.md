@@ -57,6 +57,8 @@ Palvelu toimii web-selaimessa, palvelu on tehty opinnäytetyön arviointia varte
 [Käyttötapaus 3. Työn arviointi](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-3.-Ty%C3%B6n-arviointi)  
 [Käyttötapaus 4. Arvioiden katselmointi](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-4.-Itsearvio-ja-tallentaminen)
 
+![General Use Case](http://i.imgur.com/eAw4gwS.jpg)
+
 
 
 
