@@ -51,7 +51,7 @@ Palvelu toimii web-selaimessa, palvelu on tehty opinnäytetyön arviointia varte
 [Profiili 3](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#magnus-wilsten)  
 [Profiili 4](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#donald-wilcot)  
 [Profiili 5](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#mooses-virtanen)  
-[Profiili 6](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#maisa-)
+[Profiili 6](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#maisa-turunen)
 
 
 
