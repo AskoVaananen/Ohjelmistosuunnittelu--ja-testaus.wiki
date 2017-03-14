@@ -23,4 +23,4 @@
 * (2) Valitsee arvioitavan työn.
 * (3) Arvioi työn ja tallentaa.
 * (4) Katsoo antamansa arvion.
-* (1) Kirjautuu ulos palvelusta.
+* (5) Kirjautuu ulos palvelusta.
