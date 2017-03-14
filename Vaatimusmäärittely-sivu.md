@@ -29,7 +29,19 @@ Palvelu toimii web-selaimessa, palvelu on tehty opinnäytetyön arviointia varte
 
 ## Asiakastarina
 
-[Linkki asiakastarinaan](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakastarina)
+### Yleinen asiakastarina
+
+* (1) Opiskelija kirjautuu arviointijärjestelmään ja lataa työnsä esille arvioijille. 
+* (2) Työ lähtee arvioitavaksi useampaan paikkaan, työn lataaja lähettää kutsun ennalta määritetyille arvioijille.   Arviointia varten on olemassa arviointipohja palvelussa johon kliksutellaan osuva arvio työstä.
+* (3) Opinnäytetyöntekijä tekee itsearvion ja tallentaa sen palveluun.
+* (4) Vertainen arvioi työn ja tallentaa arvionsa palveluun.
+* (5) 1. ohjaaja tekee arvion ja tallentaa sen palveluun.
+* (6) 2. ohjaaja tekee arvion ja tallentaa sen palveluun.
+* (7) Opinnäytetyön tilaaja tekee arvion ja tallentaa sen palveluun.
+* (8) Nyt ollaan saatu kaikki arviot työstä ja sen jälkeen palvelu laskee keskiarvon arvioista ja 1. arvioija voi tarkastella koostetta arvioista.
+* (9) Arvio on valmis kokousta varten.
+
+[Linkki muihin asiakastarinoihin](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakastarina)
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
