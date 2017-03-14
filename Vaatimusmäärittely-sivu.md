@@ -46,12 +46,13 @@ Palvelu toimii web-selaimessa, palvelu on tehty opinnäytetyön arviointia varte
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-[Linkki asiakasprofiileihin](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit)
+[Profiili 1](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#matti-vahtokari)  
+
 
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-[Linkki sidosryhmäkuvaan](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Sidosryhm%C3%A4kuva)
+[Sidosryhmäkuva](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Sidosryhm%C3%A4kuva)
 
 
 
