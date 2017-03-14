@@ -127,3 +127,30 @@ Tykkää kun asiat tehdään ajallaan.
 ### Välineet ja vehkeet:
 
 Harrastaa valokuvausta.
+
+
+# Maisa Turunen
+
+
+<img src="https://pbs.twimg.com/profile_images/3606458289/6d87a2b101ca810dd6860c4e940247c2_400x400.jpeg" width="270">
+
+## Persoona
+
+  * Maisa Turunen
+
+  * Maisa on 26-vuotias.
+  * Maisa on opettajana JAMK:illa ja opettaa graafista suunnittelua.
+ 
+
+### Arvot  
+
+Tämä nuori nainen panostaa ulkonäköön ja toimivuuteen.
+
+### Ryhmä/segmentti:
+
+  * Arvioija
+  * Opinnäytetyön ohjaaja
+
+### Välineet ja vehkeet:
+
+Tykkää muokata kuvia.
