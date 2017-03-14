@@ -75,7 +75,8 @@ Käyttää aktiivisesti sosiaalista mediaa
 # Donald Wilcot
 
 
-![](http://www.churchplanting.com/wp-content/uploads/2012/07/the-boss-1024x10241.jpg)
+
+<img src="http://www.churchplanting.com/wp-content/uploads/2012/07/the-boss-1024x10241.jpg" width="270">
 
 ## Persoona
 
