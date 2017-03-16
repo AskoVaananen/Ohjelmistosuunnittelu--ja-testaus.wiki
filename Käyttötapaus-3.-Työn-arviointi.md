@@ -4,7 +4,7 @@ Kun käyttäjä on onnistuneesti ladannut työn palveluun ja kutsunut arvioijat.
 
 ## Kuva
 
-![](http://imgur.com/a/DcnJs)
+![](http://i.imgur.com/CpvGByK.jpg)
 
 Linkki mock upiin (Arvioi):
 
