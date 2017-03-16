@@ -4,7 +4,7 @@ Kun arviot on suoritettu (kaikki) on 1. ohjaajalla mahdollistaa suorittaa kooste
 
 ## Kuva
 
-![]http://i.imgur.com/kdEVIRV.jpg)
+![](http://i.imgur.com/kdEVIRV.jpg)
 
 Linkki mock upiin (Arvioiden katselmointi):
 
