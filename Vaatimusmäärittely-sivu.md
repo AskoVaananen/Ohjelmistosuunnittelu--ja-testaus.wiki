@@ -86,6 +86,9 @@ Asko Väänänen
 
 ![General Use Case](http://i.imgur.com/eAw4gwS.jpg)
 
+## Touchpoint
+
+![Touchpoint](http://i.imgur.com/XbT3p7Q.png)
 
 
 
@@ -161,38 +164,16 @@ Asko Väänänen
 
 # Testauksen vaatimukset (Testing requirements)
 
-### Testattavuus
+### Testaus
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-
-
-
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
+| Id | Vaatimuksen kuvaus | 
+|:-:|:-:|
+| [TTID001](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Testitapaus-1.-Ty%C3%B6n-lataaminen-palveluun) | Työn lataaminen |
+| [TTID002](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Testitapaus-2.-Arviointiprosessi) | Arvion antaminen (Itseisarvio) |
+| [TTID003](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Testitapaus-2.-Arviointiprosessi) | Arvion antaminen (Ohjaajien arviot) |
+| [TTID004](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Testitapaus-2.-Arviointiprosessi) | Arvion antaminen (Tilaajan arvio)| 
+| [TTID005](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Testitapaus-3.-Koosteen-paikkaansapit%C3%A4vyys.) | Koosteen paikkaansapitävyys | 
 
 
-
-### Dokumentit, standardit ja lähteet
-
-
-
-
-*Lähteet*
-
-| ID | Lähde | Kuvaus | Linkki | 
-|:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
 
 
