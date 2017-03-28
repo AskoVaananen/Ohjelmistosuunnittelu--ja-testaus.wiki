@@ -1,19 +1,20 @@
-#TTOS0100 Kurssin harjoitustyö HT0
+# TTOS0100 Kurssin harjoitustyö HT0 "Vaatimusmäärittely dokumentin luominen tilaajalle"
 
-##Tämä on harjoitustyön etusivu
+## Harjoitustyön etusivu
 
 
 
-# XXXX-palvelun vaatimusmäärittely
+# Arviointityökalun vaatimusmäärittely
 
 
 ![](https://i.ytimg.com/vi/kdRulddkql8/maxresdefault.jpg)
 
 
 ### Tiedot
-
-* H8688
-* Versionumero X.Y.Z
+* Asko Väänänen
+* Tunnus: H8688
+* Ryhmä: TTV15S6
+* Versionumero 1.0
 * [Linkki vaatimusmäärittelyyn](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely-sivu)
 
 
