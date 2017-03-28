@@ -1,7 +1,7 @@
-### Testitapaus ID  : TTID002
+### Testitapaus ID  : TTID002, TTID003, TTID004
 
-  * Testitapauksen suunnittelija: Väänänen Asko
-  * Testitapauksen hyväksyjä: Väänänen Asko
+  * Testitapasten suunnittelija: Väänänen Asko
+  * Testitapausten hyväksyjä: Väänänen Asko
   * Luontipvm : 28.3.2017
 
 ### Päivityshistoria
@@ -14,7 +14,7 @@
 2. Tarkistetaan, että ohjaajat voivat arvioida työn.
 3. Tarkistetaan, että tilaaja voi arvioida työn.
 
-### Testin tavoite
+### Testien tavoitteet
 
 #### 1. Tarkistetaan, että itsearvion suorittaminen onnistuu latauksen jälkeen.
 
