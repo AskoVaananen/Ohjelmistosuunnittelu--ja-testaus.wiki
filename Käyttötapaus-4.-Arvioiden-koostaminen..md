@@ -6,9 +6,9 @@ Kun arviot on suoritettu (kaikki) on 1. ohjaajalla mahdollistaa suorittaa kooste
 
 ![](http://i.imgur.com/kdEVIRV.jpg)
 
-Linkki mock upiin (Arvioiden katselmointi):
+Linkki mock upiin (Arvioiden katselmointi, arvioiden koostaminen):
 
-[Katso arviot](https://ninjamock.com/s/N28LJ)
+[Katso arviot sekä arvioiden koostaminen](https://ninjamock.com/s/N28LJ)
 
 
 
