@@ -145,9 +145,9 @@ Palvelu toimii web-selaimessa, palvelu on tehty opinnäytetyön arviointia varte
 
 | Ominaisuus | Prioriteetti | 
 | :-: | :-: | 
-| [Työn lataaminen](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Ominaisuus---Ty%C3%B6n-lataaminen) | 1 | 
-| [Työn arvioiminen](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Ominaisuus---Ty%C3%B6n-lataaminen) | 1 | 
-| [Arvioiden koostaminen](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Ominaisuus---Ty%C3%B6n-lataaminen) | 2 | 
+| [Työn lataaminen](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Ominaisuus-1.-Ty%C3%B6n-lataaminen) | 1 | 
+| [Työn arvioiminen](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Ominaisuus-2.-Opinn%C3%A4ytety%C3%B6n-arviointi) | 1 | 
+| [Arvioiden koostaminen](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Ominaisuus-3.-Arvioiden-koostaminen) | 2 | 
 
 
 
