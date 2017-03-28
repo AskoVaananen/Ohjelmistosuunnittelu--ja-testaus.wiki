@@ -10,14 +10,13 @@ Kun kaikki arvioijat on arvioineet työn, pystyy 1.Ohjaaja koostamaan kaikkien a
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
 * [Use Case  - Arvioiden koostaminen](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-4.-Arvioiden-koostaminen.)
 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* 1. Ohjaaja koostaa arvion klikkaamalla "koosta arviot" arviointityökalussa. Edellyttäen että kaikki arvioijat on jättäneet arvion työstä. 
+* 1.Ohjaaja koostaa arvion klikkaamalla "koosta arviot" arviointityökalussa. Edellyttäen että kaikki arvioijat on jättäneet arvion työstä. 
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
