@@ -10,7 +10,7 @@ Kun ohjaaja on hyväksynyt opinnäytetyön version 0.99, lataa opiskelija itse o
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+
 
 * [Use Case  - Kirjautuminen palveluun](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-2.-Kirjautuminen-palveluun)
 * [Use Case  - Työn lataaminen palveluun](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-1.-Ty%C3%B6n-lataaminen-palveluun)
