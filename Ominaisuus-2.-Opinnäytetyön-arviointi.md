@@ -11,7 +11,7 @@ Arviointisivulla on jokaisella arvioijalla mahdollisuus arvioida työ sekä 1.Oh
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+
 
 * [Use Case  - Työn arviointi](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-3.-Ty%C3%B6n-arviointi)
 * [Use Case  - Arvioiden koostaminen](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-4.-Arvioiden-koostaminen.)
