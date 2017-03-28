@@ -26,6 +26,14 @@ Tässä vaatimusmäärittelyssä keskitytään opinnäytetyön arviointityökalu
 
 Palvelu toimii web-selaimessa, palvelu on tehty opinnäytetyön arviointia varten. Opinnäytetyö ladataan palveluun opiskelijan toimesta, jota voi sitten eri arvioijat arvioida suoraan palvelussa, kun se on kerran sinne ladattu. Arvioijilla on mahdollisuus arvioida kaikkien opiskelijoiden töitä palvelussa, joille hän toimii arvioijana. Arviot koostetaan yhteen palvelussa yhteistä katselmointia varten. Palveluun kirjaudutaan opiskelijatunnuksilla. 
 
+### Vaatimusmäärittelyn tilaaja
+
+Karo Saharinen
+
+### Vaatimusmäärittelyn toimittaja
+
+Asko Väänänen
+
 
 ## Asiakastarina
 
@@ -46,12 +54,12 @@ Palvelu toimii web-selaimessa, palvelu on tehty opinnäytetyön arviointia varte
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-[Profiili 1](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#matti-vahtokari)   
-[Profiili 2](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#tiina-jylh%C3%A4)  
-[Profiili 3](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#magnus-wilsten)  
-[Profiili 4](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#donald-wilcot)  
-[Profiili 5](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#mooses-virtanen)  
-[Profiili 6](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#maisa-turunen)
+[Matti Vahtokari](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#matti-vahtokari)   
+[Tiina Jylhä](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#tiina-jylh%C3%A4)  
+[Magnus Wilsten](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#magnus-wilsten)  
+[Donald Wilcot](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#donald-wilcot)  
+[Mooses Virtanen](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#mooses-virtanen)  
+[Maisa Turunen](https://github.com/AskoVaananen/Ohjelmistosuunnittelu--ja-testaus/wiki/Asiakasprofiilit#maisa-turunen)
 
 
 
