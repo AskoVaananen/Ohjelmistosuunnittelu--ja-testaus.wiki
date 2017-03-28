@@ -121,7 +121,7 @@ Asko Väänänen
 
 
 
-### Suorituskyky? (Performance)
+### Suorituskyky (Performance)
 
 
 | Id | Vaatimuksen kuvaus | kategoria | 
@@ -131,7 +131,7 @@ Asko Väänänen
  
 
 
-### Tietoturva?
+### Tietoturva
 
 
 | Id | Vaatimuksen kuvaus | kategoria |
