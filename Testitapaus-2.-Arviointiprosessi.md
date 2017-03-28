@@ -61,6 +61,9 @@ Testi on suunniteltu [ominaisuuden 2. Työn arviointi](https://github.com/AskoVa
 
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
-*1. Tarkistetaan, että itsearvion suorittaminen onnistuu latauksen jälkeen. Tulos: PASS
-*2. Tarkistetaan, että ohjaajat voivat arvioida työn. Tulos: FAIL
-*3. Tarkistetaan, että tilaaja voi arvioida työn. Tulos: PASS
+#### 1. Tarkistetaan, että itsearvion suorittaminen onnistuu latauksen jälkeen.
+* Tulos: PASS: Työn arviointi onnistuu ja tallentuu palveluun.
+#### 2. Tarkistetaan, että ohjaajat voivat arvioida työn.
+* Tulos: FAIL: Pudotusvalikossa näkyy liikaa töitä arvioitavaksi.
+#### 3. Tarkistetaan, että tilaaja voi arvioida työn. 
+* Tulos: PASS: Työn arviointi onnistuu ja tallentuu palveluun
